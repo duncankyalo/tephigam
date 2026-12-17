@@ -1,0 +1,8 @@
+{
+  "name": "AeroSound — Atmospheric Sounding & Tephigram Workbench",
+  "description": "Automated upper-air sounding data cleaning, quality control, and WMO tephigram thermodynamic analysis workbench for 2010–2026 radiosonde archives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
